@@ -29,7 +29,7 @@ python run_server.py
 
 #### 2.1 Register a New User
 ```bash
-curl -X POST http://127.0.0.1:8000/api/auth/register/ \
+curl -X POST https://brokerapi.aiproduct.uz/api/auth/register/ \
   -H "Content-Type: application/json" \
   -d '{
     "username": "john_broker",
@@ -53,7 +53,7 @@ Response:
 
 #### 2.2 Login as Admin User
 ```bash
-curl -X POST http://127.0.0.1:8000/api/auth/login/ \
+curl -X POST https://brokerapi.aiproduct.uz/api/auth/login/ \
   -H "Content-Type: application/x-www-form-urlencoded" \
   -d "username=admin&password=admin123"
 ```
@@ -74,7 +74,7 @@ Response:
 
 As an admin, assign the broker to your account:
 ```bash
-curl -X PUT http://127.0.0.1:8000/api/users/2/ \
+curl -X PUT https://brokerapi.aiproduct.uz/api/users/2/ \
   -H "Authorization: Token xyz9876wvu5432tsrq1098ponm7654lkji3210" \
   -H "Content-Type: application/json" \
   -d '{
@@ -86,7 +86,7 @@ curl -X PUT http://127.0.0.1:8000/api/users/2/ \
 
 #### 4.1 Purchase Tokens (if needed)
 ```bash
-curl -X POST http://127.0.0.1:8000/api/tokens/purchase/ \
+curl -X POST https://brokerapi.aiproduct.uz/api/tokens/purchase/ \
   -H "Authorization: Token xyz9876wvu5432tsrq1098ponm7654lkji3210" \
   -H "Content-Type: application/json" \
   -d '{
@@ -106,7 +106,7 @@ Response:
 
 #### 4.2 Spend Token for Analysis
 ```bash
-curl -X POST http://127.0.0.1:8000/api/tokens/spend/ \
+curl -X POST https://brokerapi.aiproduct.uz/api/tokens/spend/ \
   -H "Authorization: Token xyz9876wvu5432tsrq1098ponm7654lkji3210" \
   -H "Content-Type: application/json" \
   -d '{
@@ -125,7 +125,7 @@ Response:
 
 #### 4.3 Create New Tender Analysis
 ```bash
-curl -X POST http://127.0.0.1:8000/api/tender-analyses/ \
+curl -X POST https://brokerapi.aiproduct.uz/api/tender-analyses/ \
   -H "Authorization: Token abcd1234efgh5678ijkl9012mnop3456qrst7890" \
   -H "Content-Type: application/json" \
   -d '{
@@ -162,7 +162,7 @@ Internally, the system would:
 
 Here's how the system would update the analysis with results:
 ```bash
-curl -X PUT http://127.0.0.1:8000/api/tender-analyses/analysis_001/update/ \
+curl -X PUT https://brokerapi.aiproduct.uz/api/tender-analyses/analysis_001/update/ \
   -H "Authorization: Token abcd1234efgh5678ijkl9012mnop3456qrst7890" \
   -H "Content-Type: application/json" \
   -d '{
@@ -269,7 +269,7 @@ Response:
 #### 4.5 Update Analysis Outcome
 After participating in the tender:
 ```bash
-curl -X POST http://127.0.0.1:8000/api/tender-analyses/analysis_001/outcome/ \
+curl -X POST https://brokerapi.aiproduct.uz/api/tender-analyses/analysis_001/outcome/ \
   -H "Authorization: Token abcd1234efgh5678ijkl9012mnop3456qrst7890" \
   -H "Content-Type: application/json" \
   -d '{
@@ -288,7 +288,7 @@ Response:
 
 #### 5.1 Get Tender Statistics
 ```bash
-curl -X GET http://127.0.0.1:8000/api/statistics/ \
+curl -X GET https://brokerapi.aiproduct.uz/api/statistics/ \
   -H "Authorization: Token abcd1234efgh5678ijkl9012mnop3456qrst7890"
 ```
 
@@ -326,7 +326,7 @@ Response:
 
 #### 6.1 View Token Transactions
 ```bash
-curl -X GET http://127.0.0.1:8000/api/tokens/transactions/ \
+curl -X GET https://brokerapi.aiproduct.uz/api/tokens/transactions/ \
   -H "Authorization: Token abcd1234efgh5678ijkl9012mnop3456qrst7890"
 ```
 

@@ -2,7 +2,7 @@ import requests
 import json
 
 # Test the fixed API endpoint
-url = "http://127.0.0.1:8000/api/product-price/"
+url = "https://brokerapi.aiproduct.uz/api/product-price/"
 
 # Sample product data with a simpler name
 product_data = {

@@ -22,7 +22,7 @@ product_data = {
 }
 
 # Send request to the API without authentication
-url = "http://127.0.0.1:8000/api/product-price/"
+url = "https://brokerapi.aiproduct.uz/api/product-price/"
 headers = {"Content-Type": "application/json"}
 
 try:

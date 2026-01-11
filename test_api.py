@@ -2,7 +2,7 @@ import requests
 import json
 
 # Test the backend API endpoints
-BASE_URL = "http://127.0.0.1:8000"
+BASE_URL = "https://brokerapi.aiproduct.uz"
 
 def test_api_endpoints():
     print("Testing backend API endpoints...\n")

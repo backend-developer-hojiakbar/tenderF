@@ -284,7 +284,7 @@ export const App: React.FC = () => {
         setAuthToken(savedToken);
         try {
           // Validate the token by making a simple API call
-          const response = await fetch('http://127.0.0.1:8000/api/users/', {
+          const response = await fetch('https://brokerapi.aiproduct.uz/api/users/', {
             headers: {
               'Authorization': `Token ${savedToken}`
             }
